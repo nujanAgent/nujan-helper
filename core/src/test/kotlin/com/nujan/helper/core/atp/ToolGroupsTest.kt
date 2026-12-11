@@ -12,7 +12,7 @@ class ToolGroupsTest {
         listOf("helper_status", "job_list", "job_status", "job_stop", "job_tail", "job_wait", "dev_server_list").forEach { assertNull(it, ToolGroups.of(it)) }
         listOf("fs_read", "fs_write", "fs_move", "workspace_create", "workspace_list", "export_workspace_zip")
             .forEach { assertEquals(it, ToolGroups.FILES, ToolGroups.of(it)) }
-        listOf("run_command", "pkg_install_profile", "a_new_tool").forEach { assertEquals(it, ToolGroups.EXEC, ToolGroups.of(it)) }
+        listOf("run_command", "pkg_install_profile", "adb_find", "a_new_tool").forEach { assertEquals(it, ToolGroups.EXEC, ToolGroups.of(it)) }
         listOf("mcp_server_start", "mcp_server_list", "mcp_everything_echo").forEach { assertEquals(it, ToolGroups.MCP, ToolGroups.of(it)) }
         assertEquals(ToolGroups.APK_INSTALL, ToolGroups.of("install_apk"))
         assertEquals("its status is in the same group", ToolGroups.APK_INSTALL, ToolGroups.of("install_apk_status"))

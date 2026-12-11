@@ -187,6 +187,7 @@ object ServiceLocator {
                 ).tools(),
             )
             addAll(com.nujan.helper.mcp.UsbTools(context(), usbSerialBridge).tools())
+            addAll(com.nujan.helper.mcp.ReachTools(context()).tools())
             addAll(com.nujan.helper.mcp.PhoneTools(context(), phoneLink, phoneHands, phoneDriving, phoneJournal).tools())
         }
     }

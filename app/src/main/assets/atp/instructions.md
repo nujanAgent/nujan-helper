@@ -37,6 +37,8 @@ Out of Linux
   and pyserial open like a serial port. usb_survey finds the sensors and displays wired to a MicroPython board, once
   the person allows the scan of its pins. usb_serial_reset restarts the board's program, and usb_serial_close stops
   sharing it.
+- adb_find finds Android devices with debugging on, on this phone's Wi-Fi, hotspot or Ethernet, and their pairing,
+  connect and network-debugging ports; the adb profile's adb then pairs and connects with run_command.
 - mcp_server_list, mcp_server_install and mcp_server_start host a curated MCP server, whose tools then join these;
   mcp_server_status lists the ones this app runs, and mcp_server_stop ends one.
 
